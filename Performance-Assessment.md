@@ -2,6 +2,8 @@
 
 To execute the performance assesment for CPU, type the following in a command prompt (Windows):
 
+**It's necessary Java Runtime Environment 64bits to run the performance assessment.**
+
 ```
 prov-dominoes.bat eval:cpu
 ```
