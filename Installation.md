@@ -6,5 +6,5 @@ To install Prov-Dominoes, you can download one of the [latest releases](https://
 
 **If GPU is available double-check if the CUDA Runtime Library is on the same directory of the jar.**
 
-**CUDA Runtime for Winows 64-bits: [cudart64_101.dll](https://github.com/gems-uff/prov-dominoes/blob/master/prov-cuda/src/main/resources/lib/win_64/cudart64_101.dll)**
+**CUDA Runtime for Windows 64-bits: [cudart64_101.dll](https://github.com/gems-uff/prov-dominoes/blob/master/prov-cuda/src/main/resources/lib/win_64/cudart64_101.dll)**
 
