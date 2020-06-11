@@ -17,3 +17,21 @@
 * **Import matrices**: Generates dominoes for matrices in the format ".matrix".
 
 * **Exit**: Closes the application.
+
+## Edit
+![Menu Edit](../blob/media/m2.png?raw=true)
+* **Undo**: Undo the last command.
+
+* **Redo**: Redo the last command.
+
+* **Clear**: Clear the canvas.
+
+## Processing
+![Menu Processing](../blob/media/m3.png?raw=true)
+* **Telemetry**: Outs log information to the Java Console.
+
+* **Tuning**: Performs faster by avoiding additional checks: e.g, equally sorting the dominoes while combining to assure coherence.
+
+* **CPU**: Selects the CPU mode.
+
+* **GPU**: Selects the GPU mode.
