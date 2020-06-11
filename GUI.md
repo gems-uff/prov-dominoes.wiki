@@ -36,6 +36,8 @@
 
 * **GPU**: Selects the GPU mode.
 
+* **Device**: When in GPU mode, selects which GPU device.
+
 ## View
 ![Menu View](../blob/media/m4.png?raw=true)
 * **Full Screen**: Enters in full screen mode.
