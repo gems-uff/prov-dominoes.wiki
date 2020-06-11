@@ -1,7 +1,7 @@
 ![Graphical User Interface](../blob/media/gui.png?raw=true)
 
 * In the top, the menus (described below);
-* In the left, the Piece List;
+* In the left, the Dominoes List (assembled based on the opened PROV-N or imported CES Script;
 * In the middle, the Canvas, where combinations and transformations take place; and
 * In the right, the Visualization Tabs.
 
