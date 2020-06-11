@@ -28,10 +28,22 @@
 
 ## Processing
 ![Menu Processing](../blob/media/m3.png?raw=true)
-* **Telemetry**: Outs log information to the Java Console.
+* **Telemetry**: Outputs log information to the Java Console.
 
 * **Tuning**: Performs faster by avoiding additional checks: e.g, equally sorting the dominoes while combining to assure coherence.
 
 * **CPU**: Selects the CPU mode.
 
 * **GPU**: Selects the GPU mode.
+
+## View
+![Menu View](../blob/media/m4.png?raw=true)
+* **Full Screen**: Enters in full screen mode.
+
+* **View History Tree**: Exhibits the Command History Tree.
+
+* **Show Cell Values**: Exhibits the cell values in the matrix of the domino.
+
+* **Show Historic**: Exhibits the domino historic (aggregated combinations) on the domino.
+
+* **Show Type**: Exhibits the domino type on the domino.
