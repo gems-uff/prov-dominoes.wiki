@@ -1,5 +1,10 @@
 ![Graphical User Interface](../blob/media/gui.png?raw=true)
 
+* In the top, the menus (described below);
+* In the left, the Piece List;
+* In the middle, the Canvas, where combinations and transformations take place; and
+* In the right, the Visualization Tabs.
+
 # Menus
 ## Prov-Dominoes
 ![Menu Prov-Dominoes](../blob/media/m1.png?raw=true)
