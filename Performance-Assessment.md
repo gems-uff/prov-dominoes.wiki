@@ -1,7 +1,7 @@
 # Performance Assessment
 
 ## Requirements
-**It's necessary Java Runtime Environment 1.8+ 64bits to run the performance assessment.**
+**It's necessary [Java SE Runtime Environment 8](https://www.oracle.com/java/technologies/javase-jre8-downloads.html) 64bits to run the performance assessment.**
 
 ## On windows...
 
