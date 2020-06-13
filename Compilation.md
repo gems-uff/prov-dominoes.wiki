@@ -1,7 +1,7 @@
 # Compilation for other environments
 
 ## Requeriments
-We assume you have JDK 1.8 and Maven installed.
+We assume you have [Java SE Development Kit 8](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) and [Apache Maven 3.6+](https://maven.apache.org/download.cgi) installed.
 
 ## Compiling for Windows 64-bits...
 
