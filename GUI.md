@@ -42,7 +42,7 @@
 ![Menu View](../blob/media/m4.png?raw=true)
 * **Full Screen**: Enters in full screen mode.
 
-* **View History Tree**: Exhibits the Command History Tree.
+* **View History Graph**: Exhibits the Command History Tree.
 
 * **Show Cell Values**: Exhibits the cell values in the matrix of the domino.
 
