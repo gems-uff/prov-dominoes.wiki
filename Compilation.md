@@ -31,4 +31,4 @@ We assume you have [Java SE Development Kit 8](https://www.oracle.com/java/techn
 ```
 The jar will be packaged in the target\ directory.
 
-**The PROV-CUDA module has a precompiled CUDA library for Windows x64. For compiling library for other architectures please refer to the [makefile](https://github.com/gems-uff/prov-dominoes/blob/master/prov-cuda/src/cuda/makefile).**
+**If GPU is available and you intend to use it, you will need to install the [CUDA Runtime Library 10.1 Update 1](https://developer.nvidia.com/cuda-10.1-download-archive-update1).**
