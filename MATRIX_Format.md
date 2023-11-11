@@ -9,7 +9,7 @@ A `.matrix` file can contain multiple matrices, each defined between `BEGIN MATR
 ### Matrix Definition
 
 - **Begin and End**: Each matrix starts with `BEGIN MATRIX` and ends with `END MATRIX`.
-- **Matrix Identification**: The first cell of a matrix (at position 0,0) contains the matrix name, following the format: `<Piece Identifier> (<Row Identifier>/<Column Identifier>)`.
+- **Matrix Identification**: The first cell of a matrix (at position 0,0) contains the matrix name, following the format: `<Matrix Identifier> (<Row Identifier>/<Column Identifier>)`.
 - **Column Labels**: The first row, starting from position 0,1 (second cell), contains column labels.
 - **Row Labels**: The first column, starting from position 1,0 (second row, first cell), contains row labels.
 - **Data Values**: The cell values of the matrix start from position 1,1 and are filled row-wise.
