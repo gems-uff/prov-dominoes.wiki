@@ -19,37 +19,34 @@ A `.matrix` file can contain multiple matrices, each defined between `BEGIN MATR
 Consider the following example of a MATRIX Format file:
 
 > BEGIN MATRIX  
-> TST1 (L1/L1)&nbsp;&nbsp;&nbsp;&nbsp;LBL1&nbsp;&nbsp;&nbsp;&nbsp;LBL2&nbsp;&nbsp;&nbsp;&nbsp;LBL3&nbsp;&nbsp;&nbsp;&nbsp;LBL4  
-> LBL1&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;1  
-> LBL2&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;1  
-> LBL3&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;3  
-> LBL4&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;30  
+> WGB (En/Ac)&emsp;Mashing&emsp;Boiling&emsp;Fermentation  
+> Water&emsp;4&emsp;2&emsp;1  
+> Barley&emsp;2&emsp;6&emsp;3  
+> Wort&emsp;&nbsp;&nbsp;2&emsp;4&emsp;9  
+> Hopped_Wort&emsp;10&emsp;10&emsp;10  
 > END MATRIX
-
-
+  
 > BEGIN MATRIX  
-> TST2 (L1/L2)&nbsp;&nbsp;&nbsp;&nbsp;LL11&nbsp;&nbsp;&nbsp;&nbsp;LL21&nbsp;&nbsp;&nbsp;&nbsp;LL3  
-> LBL11&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1  
-> LBL21&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0  
-> LBL31&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1  
-> LBL41&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0  
-END MATRIX
-
-
+> USD (Ac/En)&emsp;Water&emsp;Barley&emsp;Wort&emsp;Hopped_Wort  
+> Mashing&emsp;4&emsp;2&emsp;2&emsp;10  
+> Boiling&emsp;2&emsp;6&emsp;4&emsp;10  
+> Fermentation&emsp;&nbsp;&nbsp;1&emsp;3&emsp;9&emsp;10  
+> END MATRIX  
+  
 ### Analysis
 
-- **First Matrix (TST1)**
-  - Name: TST1
-  - Dimensions: 4x4
-  - Column Labels: LBL1, LBL2, LBL3, LBL4
-  - Row Labels: LBL1, LBL2, LBL3, LBL4
+- **First Matrix (WGB)**
+  - Name: WGB (En/Ac)
+  - Dimensions: 4x3
+  - Row Labels: Water, Barley, Wort, Hopped_Wort
+  - Column Labels: Mashing, Boiling, Fermentation
   - Data: Starts from second row and second column.
 
-- **Second Matrix (TST2)**
-  - Name: TST2
-  - Dimensions: 4x3
-  - Column Labels: LL1, LL2, LL3
-  - Row Labels: LBL1, LBL2, LBL3, LBL4
+- **Second Matrix (USD)**
+  - Name: USD (Ac/En)
+  - Dimensions: 3x4
+  - Row Labels:  Water, Barley, Wort, Hopped_Wort
+  - Column Labels: Mashing, Boiling, Fermentation
   - Data: As above.
 
 ## Conclusion
