@@ -1,4 +1,4 @@
-# Tutorial: Understanding the MATRIX Format
+# Understanding the MATRIX Format
 
 The MATRIX Format is a structured way to represent data in matrix form within a file, typically with a `.matrix` extension. This format is particularly useful for representing complex data in a structured, tabular form. In this tutorial, we'll explore how to read and interpret the MATRIX Format.
 
@@ -27,18 +27,12 @@ Consider the following example of a MATRIX Format file:
 > END MATRIX
 
 
-BEGIN MATRIX
-
-TST2 (L1/L2) LL1 LL2 LL3
-
-LBL1 1 0 1
-
-LBL2 1 1 0
-
-LBL3 0 0 1
-
-LBL4 0 1 0
-
+> BEGIN MATRIX  
+> TST2 (L1/L2)1&nbsp;&nbsp;&nbsp;&nbsp;LL11&nbsp;&nbsp;&nbsp;&nbsp;LL21&nbsp;&nbsp;&nbsp;&nbsp;LL3  
+> LBL11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1  
+> LBL21&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0  
+> LBL31&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1
+L LBL41&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0
 END MATRIX
 
 
