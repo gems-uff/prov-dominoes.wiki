@@ -28,11 +28,11 @@ Consider the following example of a MATRIX Format file:
 
 
 > BEGIN MATRIX  
-> TST2 (L1/L2)1&nbsp;&nbsp;&nbsp;&nbsp;LL11&nbsp;&nbsp;&nbsp;&nbsp;LL21&nbsp;&nbsp;&nbsp;&nbsp;LL3  
-> LBL11&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1  
+> TST2 (L1/L2)&nbsp;&nbsp;&nbsp;&nbsp;LL11&nbsp;&nbsp;&nbsp;&nbsp;LL21&nbsp;&nbsp;&nbsp;&nbsp;LL3  
+> LBL11&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1  
 > LBL21&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0  
-> LBL31&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1
-L LBL41&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0
+> LBL31&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1  
+> LBL41&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;0  
 END MATRIX
 
 
