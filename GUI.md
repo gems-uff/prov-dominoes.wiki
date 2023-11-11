@@ -14,7 +14,7 @@
 
 * **Import from Script**: Import the commands in a CES Script.
 
-* **Import matrices**: Generates dominoes for matrices in the format ".matrix".
+* **Import matrices**: Generates dominoes for matrices in the [MATRIX Format](MATRIX_Format) (".matrix").
 
 * **Exit**: Closes the application.
 
