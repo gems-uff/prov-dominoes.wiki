@@ -19,11 +19,11 @@ A `.matrix` file can contain multiple matrices, each defined between `BEGIN MATR
 Consider the following example of a MATRIX Format file:
 
 > BEGIN MATRIX  
-> TST1 (L1/L1)	LBL1	LBL2	LBL3	LBL4  
-> LBL1	4	2	1	1  
-> LBL2	2	6	3	1  
-> LBL3	2	4	9	3  
-> LBL4	10	10	10	30  
+> TST1 (L1/L1)&nbsp;&nbsp;&nbsp;&nbsp;LBL1&nbsp;&nbsp;&nbsp;&nbsp;LBL2&nbsp;&nbsp;&nbsp;&nbsp;LBL3&nbsp;&nbsp;&nbsp;&nbsp;LBL4  
+> LBL1&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;1  
+> LBL2&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;1  
+> LBL3&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;3  
+> LBL4&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;&nbsp;30  
 > END MATRIX
 
 
